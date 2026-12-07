@@ -6,3 +6,8 @@
 - 주소 형식: `https://raw.githubusercontent.com/kmgkmg7573-svg/gungi-videos/main/shorts/<회차>.mp4`
 
 ※ AI 음성(제작자 목소리 기반)과 3D 애니메이션으로 만든 영상입니다.
+
+## 제품 이력서 (별도 채널)
+- `resume/<번호>_<이름>.mp4` — 「제품 이력서」 채널 쇼츠 · 릴스 (궁이 `shorts/`와 따로)
+- 주소 형식: `https://raw.githubusercontent.com/kmgkmg7573-svg/gungi-videos/main/resume/<번호>_<이름>.mp4`
+- ※ AI로 재현한 제조 과정 영상입니다.
