@@ -11,3 +11,8 @@
 - `resume/<번호>_<이름>.mp4` — 「제품 이력서」 채널 쇼츠 · 릴스 (궁이 `shorts/`와 따로)
 - 주소 형식: `https://raw.githubusercontent.com/kmgkmg7573-svg/gungi-videos/main/resume/<번호>_<이름>.mp4`
 - ※ AI로 재현한 제조 과정 영상입니다.
+
+## 생존가설 (별도 채널 · 유튜브 롱폼)
+- `survival/<회차>.mp4` — 가로 1920×1080 롱폼 · `survival/<회차>_thumb.jpg` 썸네일 1280×720
+- 주소 형식: `https://raw.githubusercontent.com/kmgkmg7573-svg/gungi-videos/ccr-9a6d7137-zqqpi2/survival/<회차>.mp4`
+- ※ 실제 기록을 바탕으로 3D로 만든 이야기 · AI 음성
